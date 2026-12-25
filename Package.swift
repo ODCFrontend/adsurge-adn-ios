@@ -17,7 +17,7 @@ let package = Package(
       name: "AdSurgeSDK",
       url:
         "https://github.com/ODCFrontend/adsurge-adn-ios/releases/download/2.1.0/AdSurgeSDK.zip",
-      checksum: "77208f2379f54f3f5da2dae4c335f655175e9118f16d1a6f5695eaaa5f845883"
+      checksum: "6d043938c60160c978cc67b52706a331a80a155c21b93854433894dccf856df2"
     )
   ]
 )
